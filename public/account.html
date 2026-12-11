@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050711" />
+    <title>My account — Shoplet</title>
+    <link rel="stylesheet" href="./pages.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <a class="logo" href="./index.html"><span class="bag-logo">S</span><span>shoplet</span></a>
+      <nav>
+        <a href="./admin.html" id="admin-link" class="hidden">Admin</a>
+        <a href="./index.html">← Back to store</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <!-- shown when nobody is logged in -->
+      <section id="auth-box" class="auth-card hidden">
+        <div class="tabs">
+          <button type="button" class="tab active" data-mode="login">Log in</button>
+          <button type="button" class="tab" data-mode="register">Create account</button>
+        </div>
+
+        <form id="auth-form">
+          <h1 id="auth-title">Welcome back</h1>
+          <label id="name-field" class="hidden">Name<input name="name" autocomplete="name" /></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required /></label>
+          <label>Password<input name="password" type="password" autocomplete="current-password" required /></label>
+          <p id="auth-error" class="form-error"></p>
+          <button type="submit" class="primary" id="auth-submit">Log in</button>
+        </form>
+      </section>
+
+      <!-- shown when someone is logged in -->
+      <section id="account-box" class="hidden">
+        <div class="account-top">
+          <div>
+            <p class="eyebrow">MY ACCOUNT</p>
+            <h1 id="account-name"></h1>
+            <p id="account-email" class="muted"></p>
+          </div>
+          <button type="button" id="sign-out" class="ghost">Sign out</button>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><strong id="stat-orders">0</strong><span>Orders</span></div>
+          <div class="stat"><strong id="stat-items">0</strong><span>Items bought</span></div>
+          <div class="stat"><strong id="stat-spent">$0.00</strong><span>Total spent</span></div>
+        </div>
+
+        <h2>My orders</h2>
+        <div id="orders" class="orders"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./account.js"></script>
+  </body>
+</html>

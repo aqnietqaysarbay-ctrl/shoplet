@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050711" />
+    <title>Admin — Shoplet</title>
+    <link rel="stylesheet" href="./pages.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <a class="logo" href="./index.html"><span class="bag-logo">S</span><span>shoplet</span></a>
+      <nav>
+        <a href="./account.html">My account</a>
+        <a href="./index.html">← Back to store</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <p class="eyebrow">ADMIN</p>
+      <h1>All orders</h1>
+
+      <!-- shown when the user is not an admin -->
+      <div id="admin-message" class="empty hidden"></div>
+
+      <section id="admin-box" class="hidden">
+        <div class="stats">
+          <div class="stat"><strong id="stat-new">0</strong><span>New</span></div>
+          <div class="stat"><strong id="stat-shipped">0</strong><span>Shipped</span></div>
+          <div class="stat"><strong id="stat-delivered">0</strong><span>Delivered</span></div>
+          <div class="stat"><strong id="stat-revenue">$0.00</strong><span>Revenue</span></div>
+        </div>
+
+        <div class="filters" id="filters">
+          <button type="button" class="filter active" data-status="all">All</button>
+          <button type="button" class="filter" data-status="new">New</button>
+          <button type="button" class="filter" data-status="shipped">Shipped</button>
+          <button type="button" class="filter" data-status="delivered">Delivered</button>
+          <button type="button" class="filter" data-status="cancelled">Cancelled</button>
+        </div>
+
+        <div id="orders" class="orders"></div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status"></div>
+
+    <script type="module" src="./admin.js"></script>
+  </body>
+</html>

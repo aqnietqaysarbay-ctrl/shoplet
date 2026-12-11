@@ -4,16 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#050711" />
-    <title>Shopify — Make room for more</title>
+    <title>Shoplet — Make room for more</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <header class="site-header">
-      <a class="logo" href="#home" aria-label="Shopify home"
-        ><span class="bag-logo">S</span><span>shopify</span></a
+      <a class="logo" href="#home" aria-label="Shoplet home"
+        ><span class="bag-logo">S</span><span>shoplet</span></a
       >
       <nav class="main-nav">
-        <a href="#why">Why Shopify <span>⌄</span></a
+        <a href="#why">Why Shoplet <span>⌄</span></a
         ><a href="#products">Products <span>⌄</span></a
         ><a href="#examples">Stores</a
         ><a href="#pricing">Pricing</a><a href="#enterprise">Enterprise</a
@@ -22,7 +22,7 @@
         >
       </nav>
       <div class="header-actions">
-        <a href="#login" id="login-link">Log in</a
+        <a href="./account.html" id="login-link">Log in</a
         ><a class="header-cta" href="#pricing">Start for free</a
         ><button class="menu-button" id="menu-button" aria-label="Open menu">
           ☰
@@ -37,17 +37,17 @@
           <h1>
             The world’s best online stores are built on
             <span class="hero-shopify"
-              ><span class="hero-bag">S</span> Shopify</span
+              ><span class="hero-bag">S</span> Shoplet</span
             >
           </h1>
           <p class="hero-description">
             With the highest-converting checkout and flexible options for every
-            size of business, Shopify stores sell more products, lower your
+            size of business, Shoplet stores sell more products, lower your
             costs, and save you time.
           </p>
           <a href="#pricing" class="hero-cta">Start for free <span>→</span></a>
           <p class="hero-footnote">
-            Try Shopify free, then get 3 months for $1/month.
+            Try Shoplet free. No credit card needed.
           </p>
         </div>
         <div class="hero-art" aria-hidden="true">
@@ -118,36 +118,40 @@
           </div>
           <p>Visit real online stores and borrow a little inspiration for your own.</p>
         </div>
+        <!-- The store cards stand in a 3D ring that turns. client/app.ts moves it. -->
         <div class="store-slider">
-          <div class="store-track">
-            <div class="store-group">
-              <a class="example-card" href="https://www.gymshark.com" target="_blank" rel="noreferrer">
-                <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.gymshark.com" alt="Gymshark online store" loading="lazy" />
-                <span>GYMSHARK <b>↗</b></span>
-              </a>
-              <a class="example-card" href="https://www.allbirds.com" target="_blank" rel="noreferrer">
-                <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.allbirds.com" alt="Allbirds online store" loading="lazy" />
-                <span>ALLBIRDS <b>↗</b></span>
-              </a>
-              <a class="example-card" href="https://spanx.com" target="_blank" rel="noreferrer">
-                <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://spanx.com" alt="Spanx online store" loading="lazy" />
-                <span>SPANX <b>↗</b></span>
-              </a>
+          <div class="store-stage" id="store-stage">
+            <div class="store-ring" id="store-ring">
+            <a class="example-card" href="https://www.gymshark.com" target="_blank" rel="noreferrer">
+              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.gymshark.com" alt="Gymshark online store" loading="lazy" />
+              <span>GYMSHARK <b>↗</b></span>
+            </a>
+            <a class="example-card" href="https://www.allbirds.com" target="_blank" rel="noreferrer">
+              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.allbirds.com" alt="Allbirds online store" loading="lazy" />
+              <span>ALLBIRDS <b>↗</b></span>
+            </a>
+            <a class="example-card" href="https://spanx.com" target="_blank" rel="noreferrer">
+              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://spanx.com" alt="Spanx online store" loading="lazy" />
+              <span>SPANX <b>↗</b></span>
+            </a>
+            <a class="example-card" href="https://www.gymshark.com" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
+              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.gymshark.com" alt="" loading="lazy" />
+              <span>GYMSHARK <b>↗</b></span>
+            </a>
+            <a class="example-card" href="https://www.allbirds.com" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
+              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.allbirds.com" alt="" loading="lazy" />
+              <span>ALLBIRDS <b>↗</b></span>
+            </a>
+            <a class="example-card" href="https://spanx.com" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
+              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://spanx.com" alt="" loading="lazy" />
+              <span>SPANX <b>↗</b></span>
+            </a>
             </div>
-            <div class="store-group" aria-hidden="true">
-              <a class="example-card" href="https://www.gymshark.com" tabindex="-1">
-                <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.gymshark.com" alt="" loading="lazy" />
-                <span>GYMSHARK <b>↗</b></span>
-              </a>
-              <a class="example-card" href="https://www.allbirds.com" tabindex="-1">
-                <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.allbirds.com" alt="" loading="lazy" />
-                <span>ALLBIRDS <b>↗</b></span>
-              </a>
-              <a class="example-card" href="https://spanx.com" tabindex="-1">
-                <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://spanx.com" alt="" loading="lazy" />
-                <span>SPANX <b>↗</b></span>
-              </a>
-            </div>
+          </div>
+          <div class="store-controls">
+            <button type="button" class="ring-button" id="ring-prev" aria-label="Previous store">←</button>
+            <span>Drag, scroll or click the arrows to spin</span>
+            <button type="button" class="ring-button" id="ring-next" aria-label="Next store">→</button>
           </div>
         </div>
         <p class="examples-note">Store photos link to the brands’ own websites.</p>
@@ -160,11 +164,11 @@
           <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://spanx.com" alt="" />
         </div>
         <div class="business-shade"></div>
-        <a class="business-logo" href="#home"><span class="bag-logo">S</span><span>shopify</span></a>
+        <a class="business-logo" href="#home"><span class="bag-logo">S</span><span>shoplet</span></a>
         <div id="start-card" class="start-card">
           <div class="start-message">
             <p class="eyebrow">YOUR IDEA STARTS HERE</p>
-            <h2>Your business starts with Shopify</h2>
+            <h2>Your business starts with Shoplet</h2>
             <p>Start for free, then build your store at your own pace.</p>
           </div>
           <form id="email-form" class="email-form">
@@ -178,7 +182,7 @@
 
         <div id="setup-panel" class="setup-panel hidden">
           <aside class="setup-sidebar">
-            <a class="logo dark-logo" href="#home"><span class="bag-logo">S</span><span>shopify</span></a>
+            <a class="logo dark-logo" href="#home"><span class="bag-logo">S</span><span>shoplet</span></a>
             <div class="setup-search">⌕　Search</div>
             <button class="side-link active">⌂　Home</button>
             <button class="side-link">▣　Orders</button>
@@ -198,7 +202,7 @@
               <span id="setup-email"></span>
               <button id="view-store">View storefront</button>
             </div>
-            <h2>Welcome to Shopify<br />Let’s set up My Store</h2>
+            <h2>Welcome to Shoplet<br />Let’s set up My Store</h2>
             <div class="setup-chat">
               <span>Work with Sidekick</span>
               <input id="store-idea" placeholder="What would you like to sell?" />
@@ -218,7 +222,7 @@
     </main>
 
     <footer class="site-footer">
-      <a class="logo" href="#home"><span class="bag-logo">S</span><span>shopify</span></a>
+      <a class="logo" href="#home"><span class="bag-logo">S</span><span>shoplet</span></a>
       <nav><a href="#products">Products</a><a href="#examples">Stores</a><a href="#pricing">Start your business</a></nav>
       <p>Make room for more.</p>
     </footer>
@@ -246,7 +250,41 @@
         </button>
       </div>
     </aside>
+    <section id="checkout-screen" class="checkout-screen" aria-hidden="true">
+      <div class="checkout-header">
+        <a class="logo" href="#home"><span class="bag-logo">S</span><span>shoplet</span></a>
+        <button id="back-to-bag" class="back-to-bag">← Back to bag</button>
+      </div>
+      <div class="checkout-layout">
+        <form id="checkout-form" class="checkout-form">
+          <p class="eyebrow">CHECKOUT</p>
+          <h1>Delivery details</h1>
+          <label>Email<input name="email" type="email" placeholder="you@example.com" required /></label>
+          <label>Full name<input name="name" autocomplete="name" required /></label>
+          <label>Address<input name="address" autocomplete="street-address" required /></label>
+          <div class="checkout-fields">
+            <label>City<input name="city" autocomplete="address-level2" required /></label>
+            <label>Postal code<input name="postalCode" autocomplete="postal-code" required /></label>
+          </div>
+          <label>Country
+            <select name="country" autocomplete="country-name" required>
+              <option value="">Choose a country</option>
+              <option>Kazakhstan</option>
+              <option>United States</option>
+              <option>United Kingdom</option>
+            </select>
+          </label>
+          <div class="checkout-payment"><strong>Payment</strong><p>Pay on delivery</p></div>
+          <button class="place-order" type="submit">Place order <span>→</span></button>
+        </form>
+        <aside class="checkout-summary">
+          <h2>Your order</h2>
+          <div id="checkout-items"></div>
+          <div class="checkout-total"><span>Total</span><strong id="checkout-total">$0.00</strong></div>
+        </aside>
+      </div>
+    </section>
     <div id="shade" class="shade"></div>
-    <script src="./app.js" defer></script>
+    <script type="module" src="./app.js"></script>
   </body>
 </html>

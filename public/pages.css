@@ -1,0 +1,420 @@
+/* Styles for the account and admin pages. Same colors and fonts as style.css */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #f8f8fc;
+  background: #050711;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 85% 0%, #4b39db33, transparent 40%),
+    radial-gradient(circle at 0% 100%, #8fbd4322, transparent 40%),
+    #050711;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.muted {
+  color: #a3a5b2;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #8fbd43;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Header */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 6.1%;
+  border-bottom: 1px solid #ffffff14;
+}
+
+.page-header nav {
+  display: flex;
+  gap: 10px;
+}
+
+.page-header nav a {
+  padding: 9px 16px;
+  border: 1px solid #ffffff2a;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.page-header nav a:hover {
+  background: #ffffff14;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: italic 800 25px Manrope, sans-serif;
+  letter-spacing: -1.5px;
+}
+
+.bag-logo {
+  width: 31px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  background: #8fbd43;
+  color: #fff;
+  font: 800 22px Georgia, serif;
+  clip-path: polygon(15% 19%, 85% 8%, 100% 100%, 0 87%);
+  transform: rotate(-6deg);
+}
+
+.page {
+  width: min(960px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 48px 0 80px;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font: 800 clamp(32px, 5vw, 48px) Manrope, sans-serif;
+  letter-spacing: -1.5px;
+}
+
+h2 {
+  margin: 44px 0 16px;
+  font: 800 24px Manrope, sans-serif;
+}
+
+/* Log in / create account */
+.auth-card {
+  max-width: 440px;
+  margin: 20px auto;
+  padding: 30px;
+  border: 1px solid #ffffff1a;
+  border-radius: 18px;
+  background: #171820;
+}
+
+.tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 26px;
+  padding: 5px;
+  border-radius: 50px;
+  background: #050711;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border: 0;
+  border-radius: 50px;
+  background: transparent;
+  color: #a3a5b2;
+  font-weight: 600;
+}
+
+.tab.active {
+  background: #fff;
+  color: #080a13;
+}
+
+.auth-card h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+label {
+  display: block;
+  margin-bottom: 14px;
+  color: #c9cad3;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 13px 14px;
+  border: 1px solid #ffffff22;
+  border-radius: 9px;
+  background: #050711;
+  color: #fff;
+  font: inherit;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: 2px solid #8fbd43;
+  border-color: transparent;
+}
+
+.form-error {
+  min-height: 20px;
+  margin: 4px 0 12px;
+  color: #ff8a80;
+  font-size: 14px;
+}
+
+.primary {
+  width: 100%;
+  padding: 15px;
+  border: 0;
+  border-radius: 50px;
+  background: #fff;
+  color: #080a13;
+  font-weight: 700;
+}
+
+.primary:hover {
+  background: #8fbd43;
+  color: #fff;
+}
+
+.ghost {
+  padding: 10px 20px;
+  border: 1px solid #ffffff2a;
+  border-radius: 50px;
+  background: transparent;
+  color: #fff;
+  font-weight: 600;
+}
+
+.ghost:hover {
+  background: #ffffff14;
+}
+
+/* Account */
+.account-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.stat {
+  padding: 20px;
+  border: 1px solid #ffffff14;
+  border-radius: 14px;
+  background: #171820;
+}
+
+.stat strong {
+  display: block;
+  font: 800 30px Manrope, sans-serif;
+}
+
+.stat span {
+  color: #a3a5b2;
+  font-size: 13px;
+}
+
+/* Orders */
+.orders {
+  display: grid;
+  gap: 16px;
+}
+
+.order-card {
+  padding: 22px;
+  border: 1px solid #ffffff14;
+  border-radius: 16px;
+  background: #171820;
+}
+
+.order-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.order-head h3 {
+  margin: 0;
+  font: 800 19px Manrope, sans-serif;
+}
+
+.order-head small {
+  color: #a3a5b2;
+}
+
+.status {
+  padding: 5px 12px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-new {
+  background: #4b39db;
+}
+
+.status-shipped {
+  background: #b7791f;
+}
+
+.status-delivered {
+  background: #5d8a24;
+}
+
+.status-cancelled {
+  background: #3a3b45;
+  color: #a3a5b2;
+}
+
+.order-items {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.order-items li {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 0;
+  border-top: 1px solid #ffffff10;
+}
+
+.order-items img {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #ffffff22;
+  font-size: 17px;
+}
+
+.empty {
+  padding: 30px;
+  border: 1px dashed #ffffff2a;
+  border-radius: 14px;
+  color: #a3a5b2;
+  text-align: center;
+}
+
+.empty a {
+  color: #8fbd43;
+  font-weight: 700;
+}
+
+/* Admin */
+.customer {
+  margin-top: 14px;
+  color: #c9cad3;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.status-buttons,
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.filters {
+  margin: 30px 0 18px;
+}
+
+.status-button,
+.filter {
+  padding: 7px 14px;
+  border: 1px solid #ffffff2a;
+  border-radius: 50px;
+  background: transparent;
+  color: #c9cad3;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-button:hover,
+.filter:hover {
+  background: #ffffff14;
+}
+
+.status-button.active,
+.filter.active {
+  background: #fff;
+  color: #080a13;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 25px;
+  transform: translate(-50%, 12px);
+  padding: 11px 17px;
+  background: #252630;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 13px;
+  opacity: 0;
+  transition: 0.2s;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (max-width: 600px) {
+  .page-header {
+    padding: 16px;
+  }
+
+  .page-header nav a {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .account-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
