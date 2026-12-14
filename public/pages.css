@@ -418,3 +418,7 @@ input:focus {
     align-items: flex-start;
   }
 }
+
+/* Own logo: a purple circle, not a green shopping bag */
+.bag-logo { clip-path: none !important; border-radius: 50%; background: #6c5ce7 !important; }
+.bag-logo:before { display: none !important; }

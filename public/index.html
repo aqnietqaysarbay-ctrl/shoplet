@@ -4,26 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#050711" />
-    <title>Shoplet — Make room for more</title>
+    <title>Shoplet — student demo shop</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
+    <p class="demo-note">Student project by Akniyet Kaisarbay · a demo shop, not a real store · payment is “pay on delivery”, no card is ever asked</p>
     <header class="site-header">
       <a class="logo" href="#home" aria-label="Shoplet home"
         ><span class="bag-logo">S</span><span>shoplet</span></a
       >
       <nav class="main-nav">
-        <a href="#why">Why Shoplet <span>⌄</span></a
-        ><a href="#products">Products <span>⌄</span></a
-        ><a href="#examples">Stores</a
-        ><a href="#pricing">Pricing</a><a href="#enterprise">Enterprise</a
-        ><a class="edition" href="#edition"
-          ><span class="mini-bag">S</span> Fall ’26 Edition</a
-        >
+        <a href="#products">Products</a
+        ><a href="https://github.com/aqnietqaysarbay-ctrl/shoplet" target="_blank" rel="noreferrer">Code on GitHub</a>
       </nav>
       <div class="header-actions">
         <a href="./account.html" id="login-link">Log in</a
-        ><a class="header-cta" href="#pricing">Start for free</a
         ><button class="menu-button" id="menu-button" aria-label="Open menu">
           ☰
         </button>
@@ -33,21 +28,21 @@
     <main>
       <section class="hero" id="home">
         <div class="hero-copy">
-          <p class="eyebrow">YOUR IDEA. YOUR BUSINESS.</p>
+          <p class="eyebrow">STUDENT PROJECT · DEMO SHOP</p>
           <h1>
-            The world’s best online stores are built on
-            <span class="hero-shopify"
+            Little things for every day, from
+            <span class="hero-brand"
               ><span class="hero-bag">S</span> Shoplet</span
             >
           </h1>
           <p class="hero-description">
-            With the highest-converting checkout and flexible options for every
-            size of business, Shoplet stores sell more products, lower your
-            costs, and save you time.
+            A small demo shop I built to practise full-stack work: browse the
+            products, add them to your bag and place a test order. Products,
+            accounts and orders come from my own API (Express + PostgreSQL).
           </p>
-          <a href="#pricing" class="hero-cta">Start for free <span>→</span></a>
+          <a href="#products" class="hero-cta">See the products <span>→</span></a>
           <p class="hero-footnote">
-            Try Shoplet free. No credit card needed.
+            Nothing here is really sold or delivered.
           </p>
         </div>
         <div class="hero-art" aria-hidden="true">
@@ -73,24 +68,16 @@
             </div>
           </div>
           <div class="float-tag tag-top">
-            <span class="tag-dot"></span> Your next big thing
+            <span class="tag-dot"></span> Demo shop
           </div>
           <div class="float-tag tag-bottom">
-            <span class="sparkle">✳</span> Made for entrepreneurs
+            <span class="sparkle">✳</span> Built with TypeScript
           </div>
           <div class="hero-mark">S</div>
         </div>
         <div class="hero-bottom">
-          <span>Turn your idea into a business</span
+          <span>Products, bag and checkout</span
           ><span class="scroll-line"></span><span>Scroll to explore ↓</span>
-        </div>
-      </section>
-
-      <section class="trusted" id="why">
-        <p>MADE FOR THE NEXT BIG THING</p>
-        <div class="trusted-words">
-          <span>allbirds</span><span>FELLOW</span><span>SPANX</span
-          ><span>brooklinen</span><span>Gymshark</span>
         </div>
       </section>
 
@@ -101,7 +88,7 @@
             <h2>Good ideas look good on you.</h2>
           </div>
           <p>
-            Explore a few products from our store. Add something to your
+            Explore a few products from the shop. Add something to your
             bag and see the shop in action.
           </p>
         </div>
@@ -110,121 +97,12 @@
         </div>
       </section>
 
-      <section class="examples-section" id="examples">
-        <div class="section-top">
-          <div>
-            <p class="eyebrow">REAL STORES. BIG IDEAS.</p>
-            <h2>See what a good idea can become.</h2>
-          </div>
-          <p>Visit real online stores and borrow a little inspiration for your own.</p>
-        </div>
-        <!-- The store cards stand in a 3D ring that turns. client/app.ts moves it. -->
-        <div class="store-slider">
-          <div class="store-stage" id="store-stage">
-            <div class="store-ring" id="store-ring">
-            <a class="example-card" href="https://www.gymshark.com" target="_blank" rel="noreferrer">
-              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.gymshark.com" alt="Gymshark online store" loading="lazy" />
-              <span>GYMSHARK <b>↗</b></span>
-            </a>
-            <a class="example-card" href="https://www.allbirds.com" target="_blank" rel="noreferrer">
-              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.allbirds.com" alt="Allbirds online store" loading="lazy" />
-              <span>ALLBIRDS <b>↗</b></span>
-            </a>
-            <a class="example-card" href="https://spanx.com" target="_blank" rel="noreferrer">
-              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://spanx.com" alt="Spanx online store" loading="lazy" />
-              <span>SPANX <b>↗</b></span>
-            </a>
-            <a class="example-card" href="https://www.gymshark.com" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
-              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.gymshark.com" alt="" loading="lazy" />
-              <span>GYMSHARK <b>↗</b></span>
-            </a>
-            <a class="example-card" href="https://www.allbirds.com" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
-              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.allbirds.com" alt="" loading="lazy" />
-              <span>ALLBIRDS <b>↗</b></span>
-            </a>
-            <a class="example-card" href="https://spanx.com" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
-              <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://spanx.com" alt="" loading="lazy" />
-              <span>SPANX <b>↗</b></span>
-            </a>
-            </div>
-          </div>
-          <div class="store-controls">
-            <button type="button" class="ring-button" id="ring-prev" aria-label="Previous store">←</button>
-            <span>Drag, scroll or click the arrows to spin</span>
-            <button type="button" class="ring-button" id="ring-next" aria-label="Next store">→</button>
-          </div>
-        </div>
-        <p class="examples-note">Store photos link to the brands’ own websites.</p>
-      </section>
-
-      <section class="business-section" id="pricing">
-        <div class="business-collage" aria-hidden="true">
-          <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.gymshark.com" alt="" />
-          <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://www.allbirds.com" alt="" />
-          <img src="https://image.thum.io/get/width/760/crop/500/noanimate/https://spanx.com" alt="" />
-        </div>
-        <div class="business-shade"></div>
-        <a class="business-logo" href="#home"><span class="bag-logo">S</span><span>shoplet</span></a>
-        <div id="start-card" class="start-card">
-          <div class="start-message">
-            <p class="eyebrow">YOUR IDEA STARTS HERE</p>
-            <h2>Your business starts with Shoplet</h2>
-            <p>Start for free, then build your store at your own pace.</p>
-          </div>
-          <form id="email-form" class="email-form">
-            <label for="business-email">Start for free</label>
-            <div class="email-row">
-              <input id="business-email" name="email" type="email" placeholder="Enter your email" required />
-              <button aria-label="Continue">→</button>
-            </div>
-          </form>
-        </div>
-
-        <div id="setup-panel" class="setup-panel hidden">
-          <aside class="setup-sidebar">
-            <a class="logo dark-logo" href="#home"><span class="bag-logo">S</span><span>shoplet</span></a>
-            <div class="setup-search">⌕　Search</div>
-            <button class="side-link active">⌂　Home</button>
-            <button class="side-link">▣　Orders</button>
-            <button class="side-link">◇　Products</button>
-            <button class="side-link">♙　Customers</button>
-            <button class="side-link">◷　Analytics</button>
-            <p>SALES CHANNELS</p>
-            <button class="side-link">▧　Online Store</button>
-            <div class="setup-sidebar-bottom">
-              <button class="side-link">⚙　Settings</button>
-              <span class="store-avatar">MS</span>
-              <span>My Store</span>
-            </div>
-          </aside>
-          <div class="setup-content">
-            <div class="setup-top">
-              <span id="setup-email"></span>
-              <button id="view-store">View storefront</button>
-            </div>
-            <h2>Welcome to Shoplet<br />Let’s set up My Store</h2>
-            <div class="setup-chat">
-              <span>Work with Sidekick</span>
-              <input id="store-idea" placeholder="What would you like to sell?" />
-              <button id="save-idea">Continue <span>→</span></button>
-            </div>
-            <div class="setup-cards">
-              <article><div class="setup-image products-image">＋</div><h3>Add something to sell</h3><p>A title, a price, and a photo are enough to start selling.</p><a href="#products">Add product</a></article>
-              <article><div class="setup-image design-image">Aa</div><h3>Choose your store design</h3><p>Start with a simple look. You can change it any time.</p><button class="setup-action" id="choose-theme">Choose a theme</button></article>
-              <article><div class="setup-image payment-image">●　●　●</div><h3>Set up payments</h3><p>Choose how customers will pay when your store is ready.</p><button class="setup-action" id="payment-info">Activate payments</button></article>
-              <article><div class="setup-image domain-image">.com</div><h3>Claim your store’s web address</h3><p>Choose an address that is easy to find and remember.</p><button class="setup-action">Choose a domain</button></article>
-              <article><div class="setup-image shipping-image">▣</div><h3>Review shipping rates</h3><p>Set the delivery options for your customers.</p><button class="setup-action">Set shipping rates</button></article>
-              <article><div class="setup-image growth-image">↗</div><h3>Get your store ready</h3><p>Finish a few simple steps before you open your store.</p><button class="setup-action">View checklist</button></article>
-            </div>
-          </div>
-        </div>
-      </section>
     </main>
 
     <footer class="site-footer">
       <a class="logo" href="#home"><span class="bag-logo">S</span><span>shoplet</span></a>
-      <nav><a href="#products">Products</a><a href="#examples">Stores</a><a href="#pricing">Start your business</a></nav>
-      <p>Make room for more.</p>
+      <nav><a href="#products">Products</a><a href="https://github.com/aqnietqaysarbay-ctrl/shoplet" target="_blank" rel="noreferrer">Code on GitHub</a></nav>
+      <p>Student project by Akniyet Kaisarbay, 2026.</p>
     </footer>
 
     <button id="cart-button" class="cart-button" aria-label="Open shopping bag">

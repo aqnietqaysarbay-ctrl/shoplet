@@ -160,7 +160,7 @@ button {
   margin: 0;
   max-width: 1060px;
 }
-.hero-shopify {
+.hero-brand {
   white-space: nowrap;
 }
 .hero-bag {
@@ -1709,3 +1709,14 @@ body.checkout-open {
     margin-top: 25px;
   }
 }
+
+/* Notice that this is a student demo, not a real store */
+.demo-note { margin: 0; padding: 8px 16px; background: #111; color: #f4f4f4; font-size: 13px; line-height: 1.4; text-align: center; }
+
+/* Own logo: a purple circle, not a green shopping bag */
+.bag-logo, .hero-bag, .mini-bag { clip-path: none !important; border-radius: 50%; background: #6c5ce7 !important; }
+.bag-logo:before, .hero-bag:before, .mini-bag:before { display: none !important; }
+/* the header sits under the student-project notice */
+.demo-note { height: 34px; display: flex; align-items: center; justify-content: center; padding: 0 16px; }
+.site-header { top: 34px; }
+@media (max-width: 600px) { .demo-note { height: 52px; font-size: 12px; } .site-header { top: 52px; } }
